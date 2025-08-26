@@ -1,0 +1,10 @@
+5ba14723fcee2c1556f6e296570b3838 *DESCRIPTION
+2c8abf7ce4c61348ea59440d08fe6241 *LICENSE
+2d1a5d35861c106641cca8470ca91ec7 *NAMESPACE
+6caace909539c6ef0e9634b322b48af4 *R/uslopes.R
+df6cc46bc7fae1a55b713f3d5065b35a *R/utest-package.R
+fdcce8f058e03e860cba1ebd589bc5e0 *R/utest.R
+9d40159f50a5fc9949cbfe95a2884126 *build/partial.rdb
+597c711bb3c2fbf5090a0ab92723a8c4 *man/uslopes.Rd
+411477076390e550c293ae63799bbf6f *man/utest-package.Rd
+b432f7c9a40b7049d6c487c5d4e28680 *man/utest.Rd
